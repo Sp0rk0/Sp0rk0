@@ -1,8 +1,8 @@
 # Matan Glam
 
-**Systems administration · Infrastructure security · Automation**
+**Malware analysis · Reverse engineering · Python development · Infrastructure security**
 
-I operate Windows and Linux environments and build tools that make infrastructure work repeatable. I like a clean handoff: what changed, what the tests proved, and how to recover if something goes wrong.
+My work spans malware analysis, reverse engineering, and the systems that defenders rely on. I build Python tools and operate Windows and Linux infrastructure. Whether I’m examining an unfamiliar binary or validating a recovery path, I want a clear record of what I observed, what I tested, and what remains unknown.
 
 ## Selected engineering work
 
@@ -14,8 +14,9 @@ I operate Windows and Linux environments and build tools that make infrastructur
 
 ## Technical focus
 
+- **Defensive security:** Malware analysis, reverse engineering, and evidence-led incident triage
 - **Identity and systems:** Active Directory, Entra ID, Microsoft 365, Windows Server, Linux
 - **Automation:** PowerShell, Python, SQLite, Git, automated testing
 - **Infrastructure:** VMware vSphere, Nutanix, Veeam, DNS, network troubleshooting, and firewall operations
 
-I’m interested in infrastructure engineering, platform operations, and security automation roles where reliability and good judgment matter.
+I’m interested in security engineering, malware analysis, and infrastructure automation roles where hands-on investigation and reliable systems matter.
